@@ -2,6 +2,13 @@
 
 **Русский** · [English](README.en.md)
 
+<p>
+  <a href="https://www.youtube.com/@Black_Triangle"><img src=".github/channels/youtube.svg" alt="YouTube · Чёрный Треугольник" width="132" height="36"></a>
+  <a href="https://t.me/black_triangle_tg"><img src=".github/channels/telegram.svg" alt="Telegram · Чёрный Треугольник" width="132" height="36"></a>
+  <a href="https://max.ru/black_triangle_tg"><img src=".github/channels/max.svg" alt="MAX · Чёрный Треугольник" width="132" height="36"></a>
+  <a href="https://vkvideo.ru/@club236684424"><img src=".github/channels/vk-video.svg" alt="VK Видео · Чёрный Треугольник" width="132" height="36"></a>
+</p>
+
 Расширение для Chrome (Manifest V3), которое добавляет кнопку ▽ прямо в плеер YouTube и
 позволяет скачивать открытое видео, аудио и субтитры — перехватывая поток самого плеера.
 Без `yt-dlp`, без сторонних сайтов и серверов: вся работа происходит локально в браузере.
